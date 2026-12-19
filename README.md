@@ -1,6 +1,6 @@
 # Shyam Electronics — website
 
-Live: https://blunteshwar.github.io/karma/
+Live: https://blunteshwar.github.io/shyam-electronics/
 
 Single-page, static website for **Shyam Electronics** (Sonu Kumar), BH-Block 647A, Shalimar Bagh, Delhi-110088.
 All business details come from the shop's business card.
@@ -34,7 +34,7 @@ python3 -m http.server 4321
 
 ## Deploy (GitHub Pages)
 
-Deployed from the `main` branch root (Settings → Pages → Deploy from a branch → `main` / `/ (root)`). Pushing to `main` redeploys. All asset paths are relative so the site works under `/karma/`. `.nojekyll` is included.
+Deployed from the `main` branch root (Settings → Pages → Deploy from a branch → `main` / `/ (root)`). Pushing to `main` redeploys. All asset paths are relative so the site works under `/shyam-electronics/`. `.nojekyll` is included.
 
 ## Placeholders
 
